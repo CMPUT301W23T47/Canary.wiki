@@ -14,7 +14,7 @@
 - [Project Members](https://github.com/CMPUT301W23T47/Canary/blob/main/doc/team.txt)
 
 ### Part 2:
-- [Project Backlog]()
+- [Project Backlog](ProductBacklog)
 
 
 
