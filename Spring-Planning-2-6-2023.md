@@ -1,0 +1,4 @@
+ -Mehar shared a github link to a past project that will acts like an example that we can follow.
+-For UI Mockup, we are planning to use Figma
+ -Based on the group assignment everyone is expected to try to do as much as they can to show the TA next week
+ -We plan our next meeting on Friday at 1:15
