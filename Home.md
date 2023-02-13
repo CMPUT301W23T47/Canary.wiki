@@ -15,6 +15,8 @@
 
 ### Part 2:
 - [Project Backlog](ProductBacklog)
+- [Object-Oriented Analysis: CRC Cards](OOACrcCards)
+
 
 
 
