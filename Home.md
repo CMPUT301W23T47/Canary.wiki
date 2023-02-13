@@ -15,6 +15,7 @@
 
 ### Part 2:
 - [Project Backlog](ProductBacklog)
+- [User Interface Mockups and Storyboard Sequences](UI-Mockups-and-Storyboard-Sequences)
 - [Object-Oriented Analysis: CRC Cards](OOA-CRC-Cards)
 
 
