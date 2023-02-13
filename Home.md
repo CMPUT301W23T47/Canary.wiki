@@ -21,7 +21,8 @@
 
 ## Sprints
 - Sprint 1 (February 3, 2023 - February 13, 2023)
-    - [Sprint Planning](Sprint-1-Planning.md)
+    - [Sprint Planning](Sprint-1-Planning)
+    - [Sprint Planning](Sprint-2-Planning)
 
 
 
