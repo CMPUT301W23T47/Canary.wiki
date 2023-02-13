@@ -1,3 +1,9 @@
 # User Interface Mockups
 
+[[/images/ui_mockups/UIMockupsWhole.png]]
+
 [Link to original](https://www.figma.com/file/nU2P1pDAlmD0SDm34fCXzc/Canary?node-id=0%3A1&t=7mYuyG0Lh5Dkx2lV-1)
+
+
+# Storyboard Sequences
+[Link to original](https://www.figma.com/file/jIMMknfWwGhNVMWq3sUd6U/Cmput301_StoryBoardMockup?node-id=0%3A1&t=dLEAq4D7B2k2nFzj-1)
