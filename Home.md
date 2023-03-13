@@ -18,8 +18,13 @@
 - [User Interface Mockups and Storyboard Sequences](UI-Mockups-and-Storyboard-Sequences)
 - [Object-Oriented Analysis: CRC Cards](OOA-CRC-Cards)
 
+### Part 3:
+- [Completed User Stories: Project Backlog](https://github.com/orgs/CMPUT301W23T47/projects/1/views/11)
+- [User Interface Mockups and Storyboard Sequences](UI-Mockups-and-Storyboard-Sequences)
+- [Object-Oriented Analysis: UML Diagram](OOA-UML)
 
 ## Sprints
+[Github Backlog](https://github.com/orgs/CMPUT301W23T47/projects/1/views/1)
 - Sprint 1 (February 3, 2023 - February 13, 2023)
     - [Sprint Planning](Sprint-1-Planning)
     - [Sprint Standup](Sprint-1-Standup)
