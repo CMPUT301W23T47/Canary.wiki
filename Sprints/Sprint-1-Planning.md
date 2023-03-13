@@ -9,7 +9,7 @@ DATE: February 6, 2023
 - [ ] Mobashhir Khan
 
 # Time Frame
-February 3, 2023 - February 13, 2023
+February 6, 2023 - February 13, 2023
 
 # Discussion
 - Mehar shared a github link to a past project that will acts like an example that we can follow.
