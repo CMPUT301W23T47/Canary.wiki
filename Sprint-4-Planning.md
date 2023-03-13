@@ -18,6 +18,4 @@ February 13, 2023 - February 23, 2023
 - We plan our next sprint meeting on 22th at 8:30 am.
 
 # Sprint Plan and Assignments
-- UML & CRC Diagram: Jugal, Dhruva
-- Story Board: Mehar
-- UI Mockup: Davin, Andrew, Mobashhir
+Different screens assigned to all group members
