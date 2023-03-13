@@ -9,12 +9,11 @@ DATE: February 10, 2023
 - [x] Mobashhir Khan
 
 # Time Frame
-February 3, 2023 - February 13, 2023
+February 6, 2023 - February 13, 2023
 
 # Discussion
-- Mehar shows us ideas for adding new qr, how the screen should look like.
-- Everyone is supposed to add as many screens as possible on Figma for the UI.
-- We plan our next sprint meeting on 17th at 8:30 am.
+- Everyone is almost done with their tasks. People can also review storyboard and help out.
+- We plan our next sprint meeting on Monday, 13th.
 
 # Sprint Plan and Assignments
 - UML & CRC Diagram: Jugal, Dhruva
