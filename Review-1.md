@@ -13,6 +13,7 @@ February 6, 2023 - February 13, 2023
 
 # Discussion
 - Everyone is working on their tasks, no issues so far in UI mockups, CRC or storyboard.
+- Everyone is supposed to add as many screens as possible on Figma for the UI
 - We plan our next standup meeting on Friday.
 
 # Sprint Plan and Assignments
