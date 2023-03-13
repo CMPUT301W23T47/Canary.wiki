@@ -14,7 +14,7 @@ February 13, 2023 - February 20, 2023
 # Discussion
 - Discussion on progress on different tasks, some doubts were cleared.
 - Andrew has some difficulty in implementing his code, android studio keeps crashing. The issue was investigated.
-- We plan our next standup meeting on 17th at 8:30 am.
+- We plan our next standup meeting on 17th.
 
 # Sprint Plan and Assignments
 Different screens assigned to all group members
