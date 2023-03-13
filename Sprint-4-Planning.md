@@ -9,13 +9,13 @@ DATE: February 27, 2023
 - [x] Mobashhir Khan
 
 # Time Frame
-February 23, 2023 - March 3, 2023
+February 27, 2023 - March 6, 2023
 
 # Discussion
 - No task was assigned to anyone due to midterms coming up.
 - Only three tasks and anyone could do it according to their availability.
 - Previous two iterations tasks to be completed before next meeting.
-- We plan our next sprint meeting on 6th at 8:30 am.
+- We plan our next review meeting on 1st.
 
 # Sprint Plan and Assignments
-Different screens assigned to all group members
+No particular tasks assigned to anyone. Anyone can do the tasks given their availability in the busy week.
