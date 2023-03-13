@@ -1,4 +1,4 @@
-DATE: February 17, 2023
+DATE: February 13, 2023
 
 # Attendees:
 - [x] Meharpreet Singh Nanda
@@ -9,13 +9,13 @@ DATE: February 17, 2023
 - [x] Mobashhir Khan
 
 # Time Frame
-February 13, 2023 - February 23, 2023
+February 13, 2023 - February 20, 2023
 
 # Discussion
-- Discussion on progress on different tasks, some doubts were cleared.
+- Everyone is given tasks to work on.
 - We decide to push to 16 tasks till the halfway checkpoint.
 - Mehar shows us the project layout. Everyone is responsible for doing everything required for their tasks - xml file, fragments, functions etc
-- We plan our next sprint meeting on 22th at 8:30 am.
+- We plan our next review meeting on 15th.
 
 # Sprint Plan and Assignments
 Different screens assigned to all group members
