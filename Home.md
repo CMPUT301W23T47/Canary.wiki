@@ -22,6 +22,24 @@
 ## Sprints
 - Sprint 1 (February 3, 2023 - February 13, 2023)
     - [Sprint Planning](Sprint-1-Planning)
+    - [Sprint Standup](Sprint-1-Standup)
+    - [Sprint Planning](Sprint-1-Review)
+- Sprint 2 (February 14, 2023 - February 20, 2023)
+    - [Sprint Planning](Sprint-2-Planning)
+    - [Sprint Standup](Sprint-2-Standup)
+    - [Sprint Planning](Sprint-2-Review)
+- Sprint 1 (February 21, 2023 - February 27, 2023)
+    - [Sprint Planning](Sprint-3-Planning)
+    - [Sprint Standup](Sprint-3-Standup)
+    - [Sprint Planning](Sprint-3-Review)
+- Sprint 1 (February 28, 2023 - March 6, 2023)
+    - [Sprint Planning](Sprint-4-Planning)
+    - [Sprint Standup](Sprint-4-Standup)
+    - [Sprint Planning](Sprint-4-Review)
+- Sprint 1 (March 7, 2023 - March 13, 2023)
+    - [Sprint Planning](Sprint-5-Planning)
+    - [Sprint Standup](Sprint-5-Standup)
+    - [Sprint Planning](Sprint-5-Review)
 
 
 
