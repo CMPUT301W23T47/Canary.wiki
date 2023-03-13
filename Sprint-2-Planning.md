@@ -12,9 +12,8 @@ DATE: February 10, 2023
 February 3, 2023 - February 13, 2023
 
 # Discussion
-- Mehar shared a github link to a past project that will acts like an example that we can follow.
-- For UI Mockup, we are planning to use Figma
-    - Based on the group assignment everyone is expected to try to do as much as they can to show the TA next week
+- Mehar shows us ideas for adding new qr, how the screen should look like.
+- 
 - We plan our next meeting on Friday at 1:15 pm.
 
 # Sprint Plan and Assignments
