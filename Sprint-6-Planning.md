@@ -17,4 +17,4 @@ March 3, 2023 - March 13, 2023
 - We plan our next sprint meeting on 10th at 8:30 am.
 
 # Sprint Plan and Assignments
-Different screens assigned to all group members
+Different test cases assigned to all group members
