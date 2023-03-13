@@ -9,7 +9,7 @@ DATE: March 10, 2023
 - [x] Mobashhir Khan
 
 # Time Frame
-March 3, 2023 - March 13, 2023
+March 6, 2023 - March 13, 2023
 
 # Discussion
 - We almost have all the parts required for the half way checkpoint coming up.
