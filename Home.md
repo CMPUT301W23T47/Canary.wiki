@@ -21,6 +21,7 @@
 ### Part 3:
 - [Completed User Stories: Project Backlog](https://github.com/orgs/CMPUT301W23T47/projects/1/views/11)
 - [User Interface Mockups and Storyboard Sequences](UI-Mockups-and-Storyboard-Sequences)
+- [App Screenshots](UI-App-Snapshots)
 - [Object-Oriented Analysis: UML Diagram](OOA-UML)
 
 ## Sprints
