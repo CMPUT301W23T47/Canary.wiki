@@ -16,23 +16,23 @@ March 13, 2023 - March 20, 2023
 - New tasks discussed and assigned to everyone for the final checkpoint.
 
 # Sprint Plan and Assignments
-- Meharpreet Singh Nanda Jugal Sadhnani:
-  1. Add comment to qr code
+- Meharpreet Singh Nanda:
+  - Add comment to qr code
 
 - Jugal Sadhnani:
-  Add comment to qr code
+  - Add comment to qr code
 
 - Davin Meas:
-  Implement image compression
-  Implement search by city
+  - Implement image compression
+  - Implement search by city
 
 - Andrew Harris:
-  Fix the pins on the map
-  Implement search by city
+  - Fix the pins on the map
+  - Implement search by city
 
 - Dhruvraj Singh:
-  View selected qr code on map
-  Convert list view to recycler view
+  - View selected qr code on map
+  - Convert list view to recycler view
 
 - Mobashhir Khan:
   View other players who scanned the same qr
