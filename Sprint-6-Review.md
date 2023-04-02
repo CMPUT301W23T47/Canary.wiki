@@ -13,7 +13,7 @@ March 13, 2023 - March 20, 2023
 
 # Discussion
 - Halfway checkpoint submission is done.
-- New tasks discussed and assigned to everyone for the final checkpoint.
+- People to continue working on their tasks.
 
 # Sprint Plan and Assignments
 - Meharpreet Singh Nanda:
