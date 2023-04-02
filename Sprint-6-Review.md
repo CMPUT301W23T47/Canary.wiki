@@ -17,7 +17,7 @@ March 13, 2023 - March 20, 2023
 
 # Sprint Plan and Assignments
 - Meharpreet Singh Nanda Jugal Sadhnani:
-- Add comment to qr code
+  1. Add comment to qr code
 
 - Jugal Sadhnani:
   Add comment to qr code
