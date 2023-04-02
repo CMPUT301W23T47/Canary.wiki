@@ -18,6 +18,20 @@ February 6, 2023 - February 13, 2023
 - We plan our next review meeting on Wednesday.
 
 # Sprint Plan and Assignments
-- UML & CRC Diagram: Jugal, Dhruv
-- Story Board: Mehar
-- UI Mockup: Davin, Andrew, Mobashhir
+- Meharpreet Singh Nanda:
+  - Story Board
+
+- Jugal Sadhnani:
+  - UML & CRC Diagram
+
+- Davin Meas:
+  - UI Mockup
+
+- Andrew Harris:
+  - UI Mockup
+
+- Dhruvraj Singh:
+  - UML & CRC Diagram
+
+- Mobashhir Khan:
+  - UI Mockup
