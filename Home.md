@@ -50,7 +50,10 @@
     - [Sprint Planning](Sprint-6-Planning)
     - [Sprint Standup](Sprint-6-Standup)
     - [Sprint Review](Sprint-6-Review)
-
+- Sprint 7 (March 20, 2023 - March 27, 2023)
+    - [Sprint Planning](Sprint-7-Planning)
+    - [Sprint Standup](Sprint-7-Standup)
+    - [Sprint Review](Sprint-7-Review)
 
 
 
