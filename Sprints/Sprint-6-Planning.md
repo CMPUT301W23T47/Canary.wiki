@@ -16,6 +16,27 @@ March 13, 2023 - March 20, 2023
 - Most test cases are done, some intent testing remains.
 - Documentation tasks are in progress.
 - Everything to be completed ASAP as submission is at 4pm.
+- Tasks for upcoming week assigned
 
 # Sprint Plan and Assignments
-Different documentation tasks assigned to all group members
+- Meharpreet Singh Nanda:
+  - Add comment to qr code
+
+- Jugal Sadhnani:
+  - Add comment to qr code
+
+- Davin Meas:
+  - Implement image compression
+  - Implement search by city
+
+- Andrew Harris:
+  - Fix the pins on the map
+  - Implement search by city
+
+- Dhruvraj Singh:
+  - View selected qr code on map
+  - Convert list view to recycler view
+
+- Mobashhir Khan:
+  - View other players who scanned the same qr
+  - Convert list view to recycler view
