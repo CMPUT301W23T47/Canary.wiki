@@ -12,8 +12,6 @@ DATE: February 17, 2023
 February 13, 2023 - February 20, 2023
 
 # Discussion
-- Most work is complete, remaining tasks to be completed by the end of the day.
-- We plan our next sprint meeting on 20th.
 
 - Meharpreet Singh Nanda:
   - Is working on his task to capture qr code
