@@ -12,4 +12,9 @@ DATE: February 15, 2023
 February 6, 2023 - February 13, 2023
 
 # Completed Tasks and Takeaways
-  - CRC, UML
+- UML & CRC Diagram
+- UI Mockup
+- Storyboard
+
+All tasks completed and submission was done on time!
+  
