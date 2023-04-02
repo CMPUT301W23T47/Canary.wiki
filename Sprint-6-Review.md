@@ -35,5 +35,5 @@ March 13, 2023 - March 20, 2023
   - Convert list view to recycler view
 
 - Mobashhir Khan:
-  View other players who scanned the same qr
-  Convert list view to recycler view
+  - View other players who scanned the same qr
+  - Convert list view to recycler view
