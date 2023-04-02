@@ -13,7 +13,11 @@ March 13, 2023 - March 20, 2023
 
 # Discussion
 - Halfway checkpoint submission is done.
-- People to continue working on their tasks.
+- Updates for the tasks:
+  - Meharpreet Singh Nanda:
+    - Started working on the task assigned along with Jugal
+  - Jugal Khubchand Sadhnani
+    - Started working on the task assigned along with Meharpreet
 
 # Sprint Plan and Assignments
 - Meharpreet Singh Nanda:
