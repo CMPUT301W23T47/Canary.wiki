@@ -20,18 +20,13 @@ February 6, 2023 - February 13, 2023
 # Sprint Plan and Assignments
 - Meharpreet Singh Nanda:
   - Story Board
-
 - Jugal Sadhnani:
   - UML & CRC Diagram
-
 - Davin Meas:
   - UI Mockup
-
 - Andrew Harris:
   - UI Mockup
-
 - Dhruvraj Singh:
   - UML & CRC Diagram
-
 - Mobashhir Khan:
   - UI Mockup
