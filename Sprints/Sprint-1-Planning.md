@@ -18,6 +18,7 @@ February 6, 2023 - February 13, 2023
 - We plan our next review meeting on Wednesday.
 
 # Sprint Plan and Assignments
+
 - Meharpreet Singh Nanda:
   - Story Board
 
