@@ -57,5 +57,3 @@
 - Sprint 8 (March 27, 2023 - April 3, 2023)
     - [Sprint Planning](Sprint-8-Planning)
     - [Sprint Standup](Sprint-8-Standup)
-    - [Sprint Review](Sprint-8-Review)
-
