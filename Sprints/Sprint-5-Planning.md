@@ -12,9 +12,29 @@ DATE: March 6, 2023
 March 6, 2023 - March 13, 2023
 
 # Discussion
-- Almost everyone was done with their tasks, should be totally done by the end of the day.
+- Almost all tasks completed until now.
 - Different test cases assigned to everyone. Everyone gets almost two cases to work on.
-- We plan our next review meeting on 8th.
 
 # Sprint Plan and Assignments
-Different test cases assigned to all group members
+- Meharpreet Singh Nanda:
+  - Test: verify leaderboard
+  - Test: add new QR code
+  - Integrate QR capture interface
+
+- Jugal Sadhnani:
+  - Test: view past QR code
+  - Test: player identified by their device
+
+- Davin Meas:
+  - Test: view other player's profiles
+
+- Andrew Harris:
+  - Test: player has a profile
+  - Test: search for nearby QR codes
+
+- Dhruvraj Singh:
+  - Test: add new QR code
+  - Test: delete scanned QR code
+
+- Mobashhir Khan:
+  - Test: QR codes have a visual representation
