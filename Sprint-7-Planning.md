@@ -12,8 +12,9 @@ DATE: March 20, 2023
 March 20, 2023 - March 27, 2023
 
 # Discussion
-- No new tasks assigned as there is nothing left.
-- Everyone to continue working on their tasks.
+- No new tasks assigned as there is nothing left
+- Everyone's task coming along well
+- Everyone to continue working on their tasks
 
 # Sprint Plan and Assignments
 - Meharpreet Singh Nanda:
