@@ -20,17 +20,16 @@ February 20, 2023 - February 27, 2023
   - Is encountering some error that needs to be fixed
 
 - Andrew Harris:
-  - Previous week's task is complete
-  - Needs some help in current tasks' XML
+  - Needs some help in Sprint 2 tasks' XML
 
 - Davin Meas:
-  - Previous week's task is complete
+  - Sprint 2 task is complete
   - Still working on the current weeks task
 
 - Dhruvraj Singh:
-  - Previous week's task is complete
+  - Sprint 2 task is complete
   - Still working on the current weeks task
  
 - Mobashhir Khan:
-  - Previous week's task is complete
+  - Sprint 2 task is complete
   - Still working on the current weeks task by following a tutorial, will be done in the weekend
