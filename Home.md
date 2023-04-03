@@ -24,6 +24,9 @@
 - [App Screenshots](UI-App-Snapshots)
 - [Object-Oriented Analysis: UML Diagram](OOA-UML)
 
+### Part 4:
+- [User Interface Mockups and Storyboard Sequences](UI-Mockups-and-Storyboard-Sequences-From-App)
+
 ## Sprints
 [Github Backlog](https://github.com/orgs/CMPUT301W23T47/projects/1/views/1)
 - Sprint 1 (February 3, 2023 - February 13, 2023)
