@@ -15,19 +15,19 @@ March 6, 2023 - March 13, 2023
 - All tasks were completed in time for submission
 - Mehar helps Andrew in completing task from sprint 2
 - Sprint 3 tasks completed:
-  - Implement map search QRs
+  - [Implement map search QRs](https://github.com/CMPUT301W23T47/Canary/issues/59)
 - Sprint 4 tasks completed:
-  - Integrate user signup
-  - Implement view for searching players
+  - [Integrate user signup](https://github.com/CMPUT301W23T47/Canary/issues/82)
+  - [Implement view for searching players](https://github.com/CMPUT301W23T47/Canary/issues/55)
 - Sprint 5 tasks completed:
-  - Test: verify leaderboard
-  - Test: add new QR code
-  - Integrate QR capture interface
-  - Test: view past QR code
-  - Test: player identified by their device
-  - Test: view other player's profiles
-  - Test: player has a profile
-  - Test: search for nearby QR codes
-  - Test: add new QR code
-  - Test: delete scanned QR code
-  - Test: QR codes have a visual representation
+  - [Test: verify leaderboard](https://github.com/CMPUT301W23T47/Canary/issues/93)
+  - [Test: add new QR code](https://github.com/CMPUT301W23T47/Canary/issues/86)
+  - [Integrate QR capture interface](https://github.com/CMPUT301W23T47/Canary/issues/95)
+  - [Test: view past QR code](https://github.com/CMPUT301W23T47/Canary/issues/88)
+  - [Test: player identified by their device](https://github.com/CMPUT301W23T47/Canary/issues/94)
+  - [Test: view other player's profiles](https://github.com/CMPUT301W23T47/Canary/issues/89)
+  - [Test: player has a profile](https://github.com/CMPUT301W23T47/Canary/issues/91)
+  - [Test: search for nearby QR codes](https://github.com/CMPUT301W23T47/Canary/issues/92)
+  - [Test: add new QR code](https://github.com/CMPUT301W23T47/Canary/issues/86)
+  - [Test: delete scanned QR code](https://github.com/CMPUT301W23T47/Canary/issues/87)
+  - [Test: QR codes have a visual representation](https://github.com/CMPUT301W23T47/Canary/issues/90)
