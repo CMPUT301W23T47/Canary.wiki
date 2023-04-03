@@ -7,3 +7,4 @@
 [[/images/ui_mockups/StoryBoardMockup3.png]]
 [[/images/ui_mockups/StoryBoardMockup4.png]]
 
+[[/images/ui_mockups/StoryBoardMockupWhole.png]]
