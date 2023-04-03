@@ -12,6 +12,8 @@ DATE: March 29, 2023
 March 20, 2023 - March 27, 2023
 
 # Completed Tasks and Takeaways
+- Andrew, Jugal, Mehar have completed their tasks
+- Rest still working
 - Sprint 6 tasks completed:
   - Add comment to qr code
   - Implement search by city
