@@ -11,7 +11,7 @@ DATE: February 17, 2023
 # Time Frame
 February 13, 2023 - February 20, 2023
 
-# Discussion
+# Updates
 
 - Meharpreet Singh Nanda:
   - Is working on his task to capture qr code
