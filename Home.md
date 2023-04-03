@@ -26,6 +26,8 @@
 
 ### Part 4:
 - [Project Backlog](https://github.com/orgs/CMPUT301W23T47/projects/1/views/10)
+- [Object-Oriented Analysis: CRC Cards](OOA-CRC-Cards)
+- [Object-Oriented Analysis: UML Diagram](OOA-UML)
 - [User Interface Screenshots and Storyboard Sequences from the App](UI-Screenshots-and-Storyboard-Sequences-From-App)
 
 ## Sprints
