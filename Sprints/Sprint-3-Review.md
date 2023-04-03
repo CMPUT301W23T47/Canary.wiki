@@ -12,9 +12,8 @@ DATE: March 1, 2023
 February 20, 2023 - February 27, 2023
 
 # Completed Tasks and Takeaways
-- Andrew has some difficulty in implementing his code, android studio keeps crashing. The issue was investigated.
-- Dhruvraj has some issue with code which was cleared.
-- Mobashhir to complete task soon
+- Mehar helped out Mobashhir, Dhruv and Davin in completing tasks from Sprint 2.
+- Andrew is still facing problems in task from Sprint 2.
 - Tasks completed:
   - Implement name generator for QR
   - Implement interface for capturing snapshot for QR
