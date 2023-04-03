@@ -16,5 +16,5 @@ March 20, 2023 - March 27, 2023
 - Rest still working
 - Sprint 6 tasks completed:
   - [Add comment to qr code](https://github.com/CMPUT301W23T47/Canary/issues/116)
-  - Implement search by city
-  - Fix the pins on the map
+  - [Implement search by city](https://github.com/CMPUT301W23T47/Canary/issues/120)
+  - [Fix the pins on the map](https://github.com/CMPUT301W23T47/Canary/issues/119)
