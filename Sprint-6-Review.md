@@ -13,6 +13,7 @@ March 13, 2023 - March 20, 2023
 
 # Completed Tasks and Takeaways
 - All tasks were completed in time for submission
+- Remaining tasks from Sprint 6 to be completed soon
 - Sprint 6 tasks completed:
   - Documentation: product backlog
   - Documentation: uml
