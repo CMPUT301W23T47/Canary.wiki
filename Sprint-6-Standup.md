@@ -26,11 +26,12 @@ March 13, 2023 - March 20, 2023
 
 - Davin Meas:
   - Documentation task completed before deadline on Monday
-  - Is working on his task to view selected QR code on map
+  - Is working on his task of image compression
 
 - Dhruvraj Singh:
   - Documentation task completed before deadline on Monday
-  - Is working on his task to view other players who scanned same QR
+  - Is working on his task to view selected QR code on map
  
 - Mobashhir Khan:
   - Documentation task completed before deadline on Monday
+  - Is working on his task to view other players who scanned same QR
