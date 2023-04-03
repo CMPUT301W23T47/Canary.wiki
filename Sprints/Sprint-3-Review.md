@@ -15,8 +15,8 @@ February 20, 2023 - February 27, 2023
 - Mehar helped out Mobashhir, Dhruv and Davin in completing tasks from Sprint 2.
 - Andrew is still facing problems in task from Sprint 2.
 - Tasks completed:
-  - Implement name generator for QR
-  - Implement interface for capturing snapshot for QR
-  - Implement preferences and details of captured QR
-  - Implement leaderboard
-  - Implement Navbar
+  - [Implement name generator for QR](https://github.com/CMPUT301W23T47/Canary/issues/53)
+  - [Implement interface for capturing snapshot for QR](https://github.com/CMPUT301W23T47/Canary/issues/51)
+  - [Implement preferences and details of captured QR](https://github.com/CMPUT301W23T47/Canary/issues/50)
+  - [Implement leaderboard](https://github.com/CMPUT301W23T47/Canary/issues/60)
+  - [Implement Navbar](https://github.com/CMPUT301W23T47/Canary/issues/73)
