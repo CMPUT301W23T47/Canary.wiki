@@ -12,10 +12,24 @@ DATE: February 27, 2023
 February 27, 2023 - March 6, 2023
 
 # Discussion
-- No task was assigned to anyone due to midterms coming up.
-- Only three tasks and anyone could do it according to their availability.
-- Previous two iterations tasks to be completed before next meeting.
-- We plan our next review meeting on 1st.
+- Tasks from Sprint 2 to be completed ASAP
+- Only 3 tasks, since it is midterm week
 
 # Sprint Plan and Assignments
-No particular tasks assigned to anyone. Anyone can do the tasks given their availability in the busy week.
+- Meharpreet Singh Nanda:
+  - View past QR codes scanned
+
+- Jugal Sadhnani:
+  - Integrate user signup
+
+- Davin Meas:
+  - Implement view for searching players
+
+- Andrew Harris:
+  - Carry forward from last week
+
+- Dhruvraj Singh:
+  - Carry forward from last week
+
+- Mobashhir Khan:
+  - Carry forward from last week
