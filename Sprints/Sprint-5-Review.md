@@ -1,4 +1,4 @@
-DATE: March 6, 2023
+DATE: March 15, 2023
 
 # Attendees:
 - [x] Meharpreet Singh Nanda
@@ -11,10 +11,23 @@ DATE: March 6, 2023
 # Time Frame
 March 6, 2023 - March 13, 2023
 
-# Discussion
-- Tasks going well for everyone.
-- Some people have some issues with their tasks, to be resolved by Friday.
-- We plan our next standup meeting on 10th.
-
-# Sprint Plan and Assignments
-Different test cases assigned to all group members
+# Completed Tasks and Takeaways
+- All tasks were completed in time for submission
+- Mehar helps Andrew in completing task from sprint 2
+- Sprint 3 tasks completed:
+  - Implement map search QRs
+- Sprint 4 tasks completed:
+  - Integrate user signup
+  - Implement view for searching players
+- Sprint 5 tasks completed:
+  - Test: verify leaderboard
+  - Test: add new QR code
+  - Integrate QR capture interface
+  - Test: view past QR code
+  - Test: player identified by their device
+  - Test: view other player's profiles
+  - Test: player has a profile
+  - Test: search for nearby QR codes
+  - Test: add new QR code
+  - Test: delete scanned QR code
+  - Test: QR codes have a visual representation
