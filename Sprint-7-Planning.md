@@ -17,23 +17,19 @@ March 20, 2023 - March 27, 2023
 
 # Sprint Plan and Assignments
 - Meharpreet Singh Nanda:
-  - Add comment to qr code
+  - Carry forward from last week
 
 - Jugal Sadhnani:
-  - Add comment to qr code
+  - Carry forward from last week
 
 - Davin Meas:
-  - Implement image compression
-  - Implement search by city
+  - Carry forward from last week
 
 - Andrew Harris:
-  - Fix the pins on the map
-  - Implement search by city
+  - Carry forward from last week
 
 - Dhruvraj Singh:
-  - View selected qr code on map
-  - Convert list view to recycler view
+  - Carry forward from last week
 
 - Mobashhir Khan:
-  - View other players who scanned the same qr
-  - Convert list view to recycler view
+  - Carry forward from last week
