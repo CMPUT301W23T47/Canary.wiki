@@ -11,10 +11,24 @@ DATE: March 3, 2023
 # Time Frame
 February 27, 2023 - March 6, 2023
 
-# Discussion
-- Not much work done due to midterms.
-- Plan to complete more work in the weekend and before the next sprint meeting.
-- Next sprint meeting on March 6.
+# Updates
 
-# Sprint Plan and Assignments
-No particular tasks assigned to anyone. Anyone can do the tasks given their availability in the busy week.
+- Meharpreet Singh Nanda:
+  - Is done with his task of viewing past QR codes
+
+- Jugal Sadhnani:
+  - Will be done with the task soon
+
+- Andrew Harris:
+  - Sprint 2 task is complete, thanks to help from Mehar
+  - Now working on sprint 3 task
+
+- Davin Meas:
+  - Is done with task from sprint 3
+  - Sprint 4 task to be completed soon
+
+- Dhruvraj Singh:
+  - Is done with task from sprint 3
+ 
+- Mobashhir Khan:
+  - Is done with task from sprint 3
