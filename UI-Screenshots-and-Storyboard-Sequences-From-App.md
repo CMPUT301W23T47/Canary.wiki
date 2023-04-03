@@ -1,4 +1,4 @@
-# User Interface Screenshots
+# User Interface Mockups
 [Figma Project](https://www.figma.com/file/nU2P1pDAlmD0SDm34fCXzc/Canary?node-id=0-1&t=DmEZ2BHT7A33H7ID-0)
 
 <img width="3889" alt="Cmput301_StoryBoard (1)-min" src="https://user-images.githubusercontent.com/64192503/229401942-1a104dae-1b01-4408-b3fe-4bd5bd1bd766.png">
