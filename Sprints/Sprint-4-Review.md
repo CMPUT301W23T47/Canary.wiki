@@ -1,4 +1,4 @@
-DATE: March 1, 2023
+DATE: March 8, 2023
 
 # Attendees:
 - [x] Meharpreet Singh Nanda
@@ -11,8 +11,14 @@ DATE: March 1, 2023
 # Time Frame
 February 27, 2023 - March 6, 2023
 
-# Discussion
-- No meeting due to midterms.
-
-# Sprint Plan and Assignments
-No particular tasks assigned to anyone. Anyone can do the tasks given their availability in the busy week.
+# Completed Tasks and Takeaways
+- Mehar helps Andrew in completing task from sprint 2
+- Sprint 2 tasks completed:
+  - Implement map for nearby QR
+- Sprint 3 tasks completed:
+  - Implement view for Player's profile
+  - Implement view for listing players
+  - Implement feature to delete QR
+  - Implement mapping for visual representation for QR
+- Sprint 4 tasks completed:
+  - View past QR codes scanned
