@@ -17,5 +17,21 @@ March 6, 2023 - March 13, 2023
 - Documentation tasks assigned to everyone.
 - We plan our next sprint meeting on 13th at 8:30 am.
 
-# Sprint Plan and Assignments
-Different documentation tasks assigned to all group members
+# Updates
+- Meharpreet Singh Nanda:
+  - Working on test cases
+
+- Jugal Sadhnani:
+  - Working on test cases
+
+- Andrew Harris:
+  - Is still working on sprint 3 task, about to be completed
+
+- Davin Meas:
+  - Working on task from sprint 4, will complete soon
+
+- Dhruvraj Singh:
+  - Working on test cases
+ 
+- Mobashhir Khan:
+  - Working on test cases
