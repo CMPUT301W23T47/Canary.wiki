@@ -1,4 +1,4 @@
-DATE: March 22, 2023
+DATE: March 29, 2023
 
 # Attendees:
 - [x] Meharpreet Singh Nanda
@@ -11,30 +11,8 @@ DATE: March 22, 2023
 # Time Frame
 March 20, 2023 - March 27, 2023
 
-# Discussion
-- Some people have errors in their tasks.
-- Discussion in the lab on how to fix those errors.
-- Try to wrap up task this weekend.
-
-# Sprint Plan and Assignments
-- Meharpreet Singh Nanda:
+# Completed Tasks and Takeaways
+- Sprint 6 tasks completed:
   - Add comment to qr code
-
-- Jugal Sadhnani:
-  - Add comment to qr code
-
-- Davin Meas:
-  - Implement image compression
   - Implement search by city
-
-- Andrew Harris:
   - Fix the pins on the map
-  - Implement search by city
-
-- Dhruvraj Singh:
-  - View selected qr code on map
-  - Convert list view to recycler view
-
-- Mobashhir Khan:
-  - View other players who scanned the same qr
-  - Convert list view to recycler view
