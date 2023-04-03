@@ -4,37 +4,33 @@ DATE: March 17, 2023
 - [x] Meharpreet Singh Nanda
 - [x] Andrew Harris
 - [x] Davin Meas
-- [ ] Jugal Khubchand Sadhnani
-- [ ] Dhruvraj Singh
+- [x] Jugal Khubchand Sadhnani
+- [x] Dhruvraj Singh
 - [x] Mobashhir Khan
 
 # Time Frame
 March 13, 2023 - March 20, 2023
 
-# Discussion
-- Everyone has started their tasks and will try to complete over the weekend.
-- There is an issue with scrolling lists, might have to update list view with recycler view.
-- Also need to change adapters.
-
-# Sprint Plan and Assignments
+# Updates
 - Meharpreet Singh Nanda:
-  - Add comment to qr code
+  - Documentation task completed before deadline on Monday
+  - Is working with Jugal on comment on QR code task
 
 - Jugal Sadhnani:
-  - Add comment to qr code
-
-- Davin Meas:
-  - Implement image compression
-  - Implement search by city
+  - Documentation task completed before deadline on Monday
+  - Is working with Meharpreet on comment on QR code task
 
 - Andrew Harris:
-  - Fix the pins on the map
-  - Implement search by city
+  - Documentation task completed before deadline on Monday
+  - Is still working on his task of fixing map pins
+
+- Davin Meas:
+  - Documentation task completed before deadline on Monday
+  - Is working on his task to view selected QR code on map
 
 - Dhruvraj Singh:
-  - View selected qr code on map
-  - Convert list view to recycler view
-
+  - Documentation task completed before deadline on Monday
+  - Is working on his task to view other players who scanned same QR
+ 
 - Mobashhir Khan:
-  - View other players who scanned the same qr
-  - Convert list view to recycler view
+  - Documentation task completed before deadline on Monday
