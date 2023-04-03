@@ -1,4 +1,4 @@
-DATE: February 15, 2023
+DATE: February 22, 2023
 
 # Attendees:
 - [x] Meharpreet Singh Nanda
@@ -11,10 +11,11 @@ DATE: February 15, 2023
 # Time Frame
 February 13, 2023 - February 20, 2023
 
-# Discussion
-- Discussion on progress on different tasks, some doubts were cleared.
+# Completed Tasks and Takeaways
 - Andrew has some difficulty in implementing his code, android studio keeps crashing. The issue was investigated.
-- We plan our next standup meeting on 17th.
+- Dhruvraj has some issue with code which was cleared.
+- Mobashhir to complete task soon
+- Tasks completed:
+  - Implement interface for capturing QR
+  - Implement view for QR code page
 
-# Sprint Plan and Assignments
-Different screens assigned to all group members
