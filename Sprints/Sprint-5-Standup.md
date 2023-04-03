@@ -11,12 +11,6 @@ DATE: March 10, 2023
 # Time Frame
 March 6, 2023 - March 13, 2023
 
-# Discussion
-- We almost have all the parts required for the half way checkpoint coming up.
-- Andrew has some parts left in his task as build has failed, to complete it anyhow by the end of the day.
-- Documentation tasks assigned to everyone.
-- We plan our next sprint meeting on 13th at 8:30 am.
-
 # Updates
 - Meharpreet Singh Nanda:
   - Working on test cases
