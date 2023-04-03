@@ -31,5 +31,3 @@ March 6, 2023 - March 13, 2023
   - Test: add new QR code
   - Test: delete scanned QR code
   - Test: QR codes have a visual representation
-
-Documentation tasks were decided and voluntarily done by everyone!
