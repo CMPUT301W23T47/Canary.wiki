@@ -4,7 +4,7 @@ DATE: March 24, 2023
 - [x] Meharpreet Singh Nanda
 - [x] Andrew Harris
 - [x] Davin Meas
-- [ ] Jugal Khubchand Sadhnani
+- [x] Jugal Khubchand Sadhnani
 - [x] Dhruvraj Singh
 - [x] Mobashhir Khan
 
