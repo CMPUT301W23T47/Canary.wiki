@@ -11,9 +11,26 @@ DATE: February 24, 2023
 # Time Frame
 February 20, 2023 - February 27, 2023
 
-# Discussion
-- Most tasks for the week is complete.
-- Next sprint meeting on 27th.
+# Updates
 
-# Sprint Plan and Assignments
-Different screens assigned to all group members
+- Meharpreet Singh Nanda:
+  - Is done with his task of implementing leaderboard
+
+- Jugal Sadhnani:
+  - Is encountering some error that needs to be fixed
+
+- Andrew Harris:
+  - Previous week's task is complete
+  - Needs some help in current tasks' XML
+
+- Davin Meas:
+  - Previous week's task is complete
+  - Still working on the current weeks task
+
+- Dhruvraj Singh:
+  - Previous week's task is complete
+  - Still working on the current weeks task
+ 
+- Mobashhir Khan:
+  - Previous week's task is complete
+  - Still working on the current weeks task by following a tutorial, will be done in the weekend
