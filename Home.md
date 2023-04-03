@@ -25,7 +25,7 @@
 - [Object-Oriented Analysis: UML Diagram](OOA-UML)
 
 ### Part 4:
-- [User Interface Mockups and Storyboard Sequences From App](UI-Mockups-and-Storyboard-Sequences-From-App)
+- [User Interface Mockups and Storyboard Sequences From App](UI-Screenshots-and-Storyboard-Sequences-From-App)
 
 ## Sprints
 [Github Backlog](https://github.com/orgs/CMPUT301W23T47/projects/1/views/1)
