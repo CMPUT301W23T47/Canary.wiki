@@ -16,6 +16,6 @@ February 13, 2023 - February 20, 2023
 - Dhruvraj has some issue with code which was cleared.
 - Mobashhir to complete task soon
 - Tasks completed:
-  - Implement interface for capturing QR
-  - Implement view for QR code page
+  - [Implement interface for capturing QR](https://github.com/CMPUT301W23T47/Canary/issues/49)
+  - [Implement view for QR code page](https://github.com/CMPUT301W23T47/Canary/issues/48)
 
