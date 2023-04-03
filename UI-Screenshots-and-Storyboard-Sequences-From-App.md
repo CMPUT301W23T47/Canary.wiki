@@ -10,9 +10,10 @@
 
 <img width="6868" alt="2-min" src="https://user-images.githubusercontent.com/64192503/229402418-405f4917-74bd-4105-93cf-8e05ad59a0af.png">
 
-<img width="3930" alt="3 (1)" src="https://user-images.githubusercontent.com/64192503/229402443-6d7a80d8-08b1-4981-b334-427f0f391b60.png">
+<img width="3930" alt="Cmput301_StoryBoardMockup" src="https://user-images.githubusercontent.com/64192503/229422692-8aa73f22-8d3e-4a2b-8b4b-2ae290a9ee71.png">
 
 <img width="4579" alt="4" src="https://user-images.githubusercontent.com/64192503/229402479-0c337680-a6c4-40f7-8a60-d361f9e1b99b.png">
 
-<img width="11295" alt="5" src="https://user-images.githubusercontent.com/64192503/229402487-afba7742-a10b-4057-a8a8-1998734b8996.png">
+<img width="11295" alt="Cmput301_StoryBoardMockup (1)-min" src="https://user-images.githubusercontent.com/64192503/229423303-a97fd338-1819-4521-9d33-add84677f0ca.png">
+
 
